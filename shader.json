@@ -2,8 +2,8 @@
   "ver": "0.1",
   "info": {
     "id": "",
-    "name": "",
-    "description": "",
+    "name": "Spikes",
+    "description": "This shader shows spikes",
     "tags": []
   },
   "renderpass": [
